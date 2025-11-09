@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Portal Berita Nusantara</h1>
+        <p>Sumber berita terkini, terpercaya, dan mudah diakses</p>
+    </header>
+
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <details>
+            <summary><b>Beranda</b></summary>
+            <p><a href="index.html">Halaman utama</a></p>
+        </details>
+
+        <details>
+            <summary><b>Kategori Utama</b></summary>
+            <ul>
+                <li><a href="nasional.html">Nasional</a></li>
+                <li><a href="internasional.html">Internasional</a></li>
+                <li><a href="ekonomi.html">Ekonomi</a></li>
+                <li><a href="olahraga.html">Olahraga</a></li>
+                <li><a href="teknologi.html">Teknologi</a></li>
+                <li><a href="hiburan.html">Hiburan</a></li>
+            </ul>
+        </details>
+        
+
+        <details>
+            <summary><b>Kategori Tambahan</b></summary>
+            <ul>
+                <li><a href="opini.html">Opini</a></li>
+                <li><a href="lifestyle.html">Lifestyle</a></li>
+                <li><a href="foto.html">Foto</a></li>
+                <li><a href="video.html">Video</a></li>
+                <li><a href="trending.html">Trending</a></li>
+            </ul>
+        </details>
+
+        <details>
+            <summary><b>Informasi</b></summary>
+            <ul>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+                <li><a href="redaksi.html">Redaksi</a></li>
+                <li><a href="privacy.html">Kebijakan Privasi</a></li>
+            </ul>
+        </details>
+    </nav>
+
+    <!-- Banner Sponsor -->
+     <section class="banner-sponsor">
+        <h2>Banner Sponsor</h2>
+
+  <!-- Contoh iklan sponsor komersial -->
+  <div class="sponsor-container">
+    <a href="https://www.shopee.co.id" target="_blank">
+      <img src="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1634025439/01k8dfhtpkbgsmsp26r2zk930r.jpg" alt="Promo Shopee Akhir Tahun">
+    </a>
+
+    <a href="https://www.bca.co.id" target="_blank">
+      <img src="https://mediaasuransinews.co.id/wp-content/uploads/2024/07/BCA-Blu.jpg" alt="BCA - Solusi Perbankan Digital">
+    </a>
+
+    <a href="https://www.telkomsel.com" target="_blank">
+      <img src="https://gadget.jagatreview.com/wp-content/uploads/2024/08/Jaringan-5G-Telkomsel.png" alt="Telkomsel - Jaringan Terluas di Indonesia">
+    </a>
+  </div>
+  <p class="note-sponsor">Disponsori oleh mitra resmi kami</p>
+</section>
+
+
+    <!-- SLIDER BERITA UTAMA -->
+<section class="slider">
+  <h2>Berita Utama</h2>
+
+  <div class="slider-container">
+    <div class="slide active">
+      <img src="https://asset.kompas.com/data/todaysphoto/2018/foto/73f614858444241bddf143/p_1762321029b98-presiden-prabowo-resmikan-stasiun-baru-tanah-abang.jpg" alt="Berita Utama 1">
+      <div class="caption">
+        <h3>Presiden Resmikan Proyek Infrastruktur Baru</h3>
+        <p><em>28 September 2025 | Nasional</em></p>
+        <a href="berita1.html" class="btn">Baca Selengkapnya</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="https://cdn.antaranews.com/cache/1200x800/2025/11/06/v2p2zd6p.jpg" alt="Berita Utama 2">
+      <div class="caption">
+        <h3>tsunami drill di padang</h3>
+        <p><em>27 September 2025 | Ekonomi</em></p>
+        <a href="berita2.html" class="btn">Baca Selengkapnya</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img/slider3.jpg" alt="Berita Utama 3">
+      <div class="caption">
+        <h3>Timnas Indonesia Menang Telak di Kualifikasi</h3>
+        <p><em>26 September 2025 | Olahraga</em></p>
+        <a href="berita3.html" class="btn">Baca Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="navigation">
+    <span class="dot active" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+  </div>
+</section>
+
+
+
+    <section class="search">
+        <h2>Pencarian Berita</h2>
+        <form action="cari.html" method="get">
+            <input type="text" name="q" placeholder="Cari berita...">
+            <button type="submit">Cari</button>
+        </form>
+    </section>
+
+    <section class="gallery">
+        <h2>Galeri Foto Berita</h2>
+        <div class="gallery-grid">
+            <img src="https://i.ytimg.com/vi/lcc_NInY9SE/maxresdefault.jpg" alt="foto1">
+            <img src="https://i.ytimg.com/vi/G31setbrPNU/maxresdefault.jpg" alt="foto2">
+            <img src="https://assetd.kompas.id/R2eBvN3jpH_5_NOupd1PrlsBvFg=/fit-in/1024x855/filters:format(webp):quality(80):watermark(https://cdn-content.kompas.id/umum/kompas_main_logo.png,-16p,-13p,0)/https://asset.kgnewsroom.com/photo/pre/2024/09/12/2274f94a-87ca-4a96-9f04-5f2066dff088_jpg.jpg" alt="foto3">
+            <img src="https://i.ytimg.com/vi/Xzl2Qevk2GQ/hqdefault.jpg" alt="foto4">
+            <img src="https://i.ytimg.com/vi/OHBoZ0-kwy0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAqRN371AJ03khJto0_hhHHmt-OPg" alt="foto5">
+            <img src="https://i.ytimg.com/vi/tQJNuHfKm3U/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBOxFXNaj1mpVS7u6drT6lS0Sj0BQ" alt="foto6">
+        </div>
+    </section>
+
+    <main>
+        <section class="news">
+            <h2>Berita Terkini</h2>
+            <article>
+                <h3>Presiden Resmikan Proyek Infrastruktur Baru</h3>
+                <p><em>28 September 2025 | Nasional</em></p>
+                <p>Presiden meresmikan proyek infrastruktur strategis di berbagai wilayah Indonesia.</p>
+                <a href="berita2.html" class="btn-read">Baca Selengkapnya</a>
+            </article>
+        </section>
+    </main>
+
+    <section class="comment">
+        <h2>Tinggalkan Komentar</h2>
+        <form action="komentar.html" method="post">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="komentar">Komentar</label>
+            <textarea id="komentar" name="komentar" rows="5" required></textarea>
+
+            <button type="submit">Kirim Komentar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Portal Berita Nusantara. Semua hak cipta dilindungi.</p>
+    </footer>
+
+</body>
+</html>
